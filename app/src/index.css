@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stef-50: #f0f9ff;
+  --color-stef-100: #e0f2fe;
+  --color-stef-200: #bae6fd;
+  --color-stef-300: #7dd3fc;
+  --color-stef-400: #5eb8e8;
+  --color-stef-500: #3a9fd4;
+  --color-stef-600: #2a7fb8;
+  --color-stef-700: #1e5f8f;
+  --color-stef-800: #1e3a5f;
+  --color-stef-900: #152a45;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-stef-50 text-stef-900 antialiased;
+}
+
+.prose-lesson p {
+  @apply mb-4 text-slate-600 leading-relaxed;
+}
+
+.prose-lesson h3 {
+  @apply text-lg font-semibold text-stef-800 mt-8 mb-3;
+}
+
+.prose-lesson ul {
+  @apply list-disc list-inside mb-4 space-y-1 text-slate-600;
+}
+
+.prose-lesson ol {
+  @apply list-decimal list-inside mb-4 space-y-1 text-slate-600;
+}
+
+.prose-lesson a {
+  @apply text-stef-600 hover:text-stef-500 underline underline-offset-2;
+}
+
+.prose-lesson code:not(pre code) {
+  @apply bg-stef-100 text-stef-700 px-1.5 py-0.5 rounded text-sm;
+}
+
+.mermaid {
+  @apply my-6 flex justify-center;
+}
