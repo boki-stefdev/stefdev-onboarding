@@ -22,7 +22,7 @@ export function LessonView({ lesson }: LessonViewProps) {
   }, [lesson.slug])
 
   return (
-    <article className="w-full max-w-4xl">
+    <article className="w-full">
       <header className="mb-8">
         <div className="flex items-center gap-2 text-xs text-slate-500 mb-3">
           <span className="px-2 py-0.5 rounded bg-stef-100 text-stef-700 uppercase tracking-wide font-medium">

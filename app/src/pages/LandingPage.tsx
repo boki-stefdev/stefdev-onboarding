@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 export function LandingPage() {
   return (
-    <div className="w-full max-w-5xl">
+    <div className="w-full">
       <div className="mb-10">
         <img
           src="/stefdev-logo.png"
